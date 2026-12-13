@@ -1,0 +1,18 @@
+.venv/
+.python/
+__pycache__/
+models/
+data/
+*.wav
+*.log
+
+# Never publish transcripts, recordings or keys.
+*.db
+*.db-*
+*.bak
+*.mp3
+*.m4a
+.env*
+*.pem
+*.key
+.claude/
